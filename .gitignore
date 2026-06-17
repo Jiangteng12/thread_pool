@@ -1,0 +1,23 @@
+# 构建目录
+build/
+out/
+cmake-build-*/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 编译产物
+*.o
+*.a
+*.so
+*.exe
+
+# Claude
+.claude/
+
+# 系统
+.DS_Store
+Thumbs.db
